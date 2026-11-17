@@ -125,7 +125,7 @@ def validate_poster(pptx, svg=None):
             col = 1 + 3 * k + j
             ranked = sorted(enumerate(CONDITIONS), key=lambda item: (-mean(group, item[1], metric), item[0]))
             expected = 2 + ranked[0][0]
-            assert [i for i in range(2, len(groups)) if groups[i][col][1]] == [expected], (group, metric)
+            assert [i for i in range(2, len(groups)) if groups[i][col][1]] == [expected], ("bold differs", group, metric)
     assert "유형별 대표 질문의 조건별 점수" in text
     assert "방법 질문 25개의 원점수 평행좌표" not in text
     return {

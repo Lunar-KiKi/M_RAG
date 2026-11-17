@@ -1,11 +1,11 @@
 {
-  "date": "2026-11-10",
+  "date": "2026-11-17",
   "editor": "한컴독스 웹 한글(Chrome)",
-  "document": "M_RAG_QUESTION_GROUPS_20261110_v42.hwpx",
-  "hwpx_sha256": "61c551ce88abc8a165d261e914ec27f8cdff41d8789efc6c723bb4f0358758d6",
-  "pdf_sha256": "0aac24d54f2960d202699186221761dd1ce13dd7fac4ff54e500bd5bf24ef9fa",
+  "document": "M_RAG_PUBLIC_FINAL_20261117.hwpx",
+  "hwpx_sha256": "dfdb762e6b9db0981206eb7843667ac71fcaf00445579433b05a7f647d951a3a",
+  "pdf_sha256": "194b99e3504e296996eda24cc2978f485ee85b2e5eb21e3518c1ba2e19fe07e5",
   "pdf_pages": 47,
-  "page_map_stable_from": "v42 draft 3 to final: 47 pages, all body text identical; caption anchors confirmed on page images because body references repeat the bracketed labels",
+  "page_map_stable_from": "2026-11-17 rebuild from the current manuscript: opened in Hancom Docs web editor and exported to PDF; 47 pages, printed footers and every glyph-resolved heading identical to the previous map; the 14 caption anchors (figures 1-1, 2-1~2-4, 4-1, 4-2, 5-2, 5-4, 5-5, tables 5-1, 5-2, 5-4, references) confirmed on rendered page images at the same pages",
   "checked": [
     "v1~v5 한컴 내보내기 47~50쪽을 쪽별로 확인하고 빈 공간, 표 배치, 그림 크기를 수정",
     "v6 편집 화면에서 표 5-2(16쪽)와 그림 5-4(19쪽)를 실제 본문 폭으로 확인",
@@ -110,11 +110,22 @@
     "FINALDOCS/VALIDATION/EDITOR_EVIDENCE_20261021/v39-section-5-5-and-6-p19-p25.png": "8f39a9f9f8f44cca2854215054fb1e93872540304eb812102641162ce3bc626e",
     "FINALDOCS/VALIDATION/EDITOR_EVIDENCE_20261021/v40-section-4-1-and-6-p9-p25.png": "bf37266b0bc4e871b6c9522b9cfd96281d2510d9a3c0c72ce2242f36e7df96e5",
     "FINALDOCS/VALIDATION/EDITOR_EVIDENCE_20261021/v40g-figure-list-and-figure-4-2-p11.png": "7c9d4bebd9c68375b34825bd0d879570a87f70554c9aa553eb38cb5ebe64d97c",
-    "FINALDOCS/VALIDATION/EDITOR_EVIDENCE_20261021/v40h-palette-figures-1-1-and-4-2.png": "7beabcb8c1dd96808ecd83ab2c85cb411ceafd0e7cf47e28acfa029c5ec94b98",
-    "FINALDOCS/VALIDATION/EDITOR_EVIDENCE_20261021/v40i-muted-palette-figures-1-1-and-4-2.png": "a0223629e69eecc697b6f558c3992192351d377e0c23b9600d2964e26ab78c19",
-    "FINALDOCS/VALIDATION/EDITOR_EVIDENCE_20261021/v40j-greyscale-safe-figures-1-1-and-4-2.png": "b3888a224669d05e9b8d416ec72f8167d4d830af7027309e861e1d1820cfbb6f",
-    "FINALDOCS/VALIDATION/EDITOR_EVIDENCE_20261021/v40k-section-4-1-environment-p9-and-figure-4-2.png": "a49aefbcb28b1f21c5591e25bd5a6538e2ee7dccc6a73161bc3a620ea9f7b7af",
-    "FINALDOCS/VALIDATION/EDITOR_EVIDENCE_20261021/v41-approval-signature-lines-and-figures-2-1-2-3.png": "fe9fab0cd2f9540d876ad7fb96549e63c0803ee6746c664276ff70eb052f90da",
-    "FINALDOCS/VALIDATION/EDITOR_EVIDENCE_20261021/v42-approval-page-and-scd-cases-p5.png": "2bc5078a6ea6b13f8fecccf5f016992901b5f9a38fc67ee3eee9abe42b4ec162"
+    "FINALDOCS/VALIDATION/EDITOR_EVIDENCE_20261021/v40h-palette-figures-1-1-and-4-2.png": "7beabcb8c1dd96808ecd83ab2c85cb411ceafd0e7cf47e28acfa029c5ec94b98"
+  },
+  "previous_review": {
+    "date": "2026-11-10",
+    "document": "M_RAG_QUESTION_GROUPS_20261110_v42.hwpx",
+    "hwpx_sha256": "61c551ce88abc8a165d261e914ec27f8cdff41d8789efc6c723bb4f0358758d6",
+    "pdf_sha256": "0aac24d54f2960d202699186221761dd1ce13dd7fac4ff54e500bd5bf24ef9fa"
+  },
+  "evidence_not_retained": {
+    "files": {
+      "FINALDOCS/VALIDATION/EDITOR_EVIDENCE_20261021/v40i-muted-palette-figures-1-1-and-4-2.png": "a0223629e69eecc697b6f558c3992192351d377e0c23b9600d2964e26ab78c19",
+      "FINALDOCS/VALIDATION/EDITOR_EVIDENCE_20261021/v40j-greyscale-safe-figures-1-1-and-4-2.png": "b3888a224669d05e9b8d416ec72f8167d4d830af7027309e861e1d1820cfbb6f",
+      "FINALDOCS/VALIDATION/EDITOR_EVIDENCE_20261021/v40k-section-4-1-environment-p9-and-figure-4-2.png": "a49aefbcb28b1f21c5591e25bd5a6538e2ee7dccc6a73161bc3a620ea9f7b7af",
+      "FINALDOCS/VALIDATION/EDITOR_EVIDENCE_20261021/v41-approval-signature-lines-and-figures-2-1-2-3.png": "fe9fab0cd2f9540d876ad7fb96549e63c0803ee6746c664276ff70eb052f90da",
+      "FINALDOCS/VALIDATION/EDITOR_EVIDENCE_20261021/v42-approval-page-and-scd-cases-p5.png": "2bc5078a6ea6b13f8fecccf5f016992901b5f9a38fc67ee3eee9abe42b4ec162"
+    },
+    "note": "2026-11-17 확인: 이 5개 화면 캡처는 저장소에 커밋되지 않았고 작업 폴더에서도 지워져 남아 있지 않다. 해시는 당시 기록이다."
   }
 }

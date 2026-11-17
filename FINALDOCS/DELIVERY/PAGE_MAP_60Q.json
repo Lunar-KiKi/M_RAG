@@ -1,11 +1,11 @@
 {
-  "manuscript_sha256": "bc35b3ebb43762cf31871700979ca272b09ce20aa17bfd0bfea93eb997c26e11",
-  "manuscript_lf_sha256": "7010589fb6d6e8fa3ec554d673d514ac50e2fff66f7db45e67350a50b883604b",
+  "manuscript_sha256": "3efcfdc14ec572a59aebc93b70a0205cb0d80efdf20dd05b42d600d172e16d25",
+  "manuscript_lf_sha256": "c8188e9966a209144cd9858b60b080d1f587fb53935f5fb0a0f85b41fac5a640",
   "layout_code_lf_sha256": {
     "build_thesis_hwpx.py": "5f01f98d53ccfd062424bbe03d309eb31ddcf12fbed912286514d3e136f980a1",
     "layout_policy.py": "dacead1a459771c87ffc78331e9629ba6e2487238af6323aa3bd225e5dce7cb4"
   },
-  "pdf_sha256": "0aac24d54f2960d202699186221761dd1ce13dd7fac4ff54e500bd5bf24ef9fa",
+  "pdf_sha256": "194b99e3504e296996eda24cc2978f485ee85b2e5eb21e3518c1ba2e19fe07e5",
   "pdf_pages": 47,
   "physical_pages": {
     "1. 서론": 7,

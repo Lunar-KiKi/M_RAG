@@ -41,7 +41,7 @@
       "role": "submission_input_or_master"
     },
     "FINALDOCS/DATA/THESIS_TABLES_60Q.json": {
-      "sha256": "d59a5b01abf77a051d6711c9e8d6577cb068bda5f83da163c2db79678387c97c",
+      "sha256": "d53bad50f0980fc9d129596d9e2dda13664d9e74d3578d9e1f982e1575cfff02",
       "hash_method": "UTF-8 bytes, CRLF normalized to LF",
       "baseline_raw_sha256": "c162ac4adef05a75fff17f9ee8498ccc15ee569ed919a662b99595ee16b3dc72",
       "role": "submission_input_or_master",
@@ -55,7 +55,7 @@
       "role": "submission_input_or_master"
     },
     "FINALDOCS/DELIVERY/GRADUATION_REPORT_60Q_FINAL.hwpx": {
-      "sha256": "61c551ce88abc8a165d261e914ec27f8cdff41d8789efc6c723bb4f0358758d6",
+      "sha256": "dfdb762e6b9db0981206eb7843667ac71fcaf00445579433b05a7f647d951a3a",
       "hash_method": "raw bytes",
       "baseline_raw_sha256": "9d06b46ff158442623a626f77236a5f50f9a5d7cf326f0d0452e2053b1ad6af0",
       "role": "submission_input_or_master",
@@ -64,7 +64,7 @@
       "bytes": null
     },
     "FINALDOCS/DELIVERY/GRADUATION_REPORT_60Q_FINAL.pdf": {
-      "sha256": "0aac24d54f2960d202699186221761dd1ce13dd7fac4ff54e500bd5bf24ef9fa",
+      "sha256": "194b99e3504e296996eda24cc2978f485ee85b2e5eb21e3518c1ba2e19fe07e5",
       "hash_method": "raw bytes",
       "baseline_raw_sha256": "9025c6901914d00d0b0ce624f01d8d9d50026af787815827d7c62164dbab5b8d",
       "role": "submission_input_or_master",
@@ -73,7 +73,7 @@
       "bytes": null
     },
     "FINALDOCS/DELIVERY/PAGE_MAP_60Q.json": {
-      "sha256": "c9489133359c810eeb6e1e4e8a72fcd1d1dc7a1d196434acad66eb6febbec52d",
+      "sha256": "7fec5617c06118859d21c8adf1eed1bbca996a34a0de46c5cb4de39385185a8e",
       "hash_method": "UTF-8 bytes, CRLF normalized to LF",
       "baseline_raw_sha256": "537928a679a578d0e89878b0c0df5f4ed7e3b59615c19ba4993ac0633a509294",
       "role": "submission_input_or_master",
@@ -298,7 +298,7 @@
       "bytes": null
     },
     "FINALDOCS/MANUSCRIPT/GRADUATION_REPORT_TRANSFER_KO_60Q.md": {
-      "sha256": "7010589fb6d6e8fa3ec554d673d514ac50e2fff66f7db45e67350a50b883604b",
+      "sha256": "c8188e9966a209144cd9858b60b080d1f587fb53935f5fb0a0f85b41fac5a640",
       "hash_method": "UTF-8 bytes, CRLF normalized to LF",
       "baseline_raw_sha256": "e4aec66013ffcbb045bd82f3fa00a70a9e157245f71a1675053c83ff514beb56",
       "role": "submission_input_or_master",
@@ -316,7 +316,7 @@
       "before_ttest_anova_sha256": "7d1cfc14d3429a3fb7a5a5d1229e394edf8a3e64e58d242b9b7a7110b32d695a"
     },
     "FINALDOCS/POSTER/FINAL/M_RAG_A1_FINAL_EDITABLE.pptx": {
-      "sha256": "a29a931472d1254fe6656a500afe9ef2dc24dba7f8d7a85ee4bc4f366faca48e",
+      "sha256": "b29992288ba768fa2f62af800132224b38585aab034bceceb2f81d1ac4f396c4",
       "hash_method": "raw bytes",
       "baseline_raw_sha256": "b82a8c8b3a6e8419dff094e9c2d415ba78f42830b83b03467bb31d6b0b2ee2ce",
       "role": "submission_input_or_master",
@@ -326,7 +326,7 @@
       "bytes": 1215959
     },
     "FINALDOCS/POSTER/FINAL/M_RAG_A1_FINAL_EDITABLE.svg": {
-      "sha256": "308bc593fdbe3b24524757ca7bb110a017b50f62b4c79bd366a3f9a3e35d5eb6",
+      "sha256": "a915dd978be1356edc690823ee4daa76e374fafac9ba9a21ec1f50e1e943ca44",
       "hash_method": "UTF-8 bytes, CRLF normalized to LF",
       "baseline_raw_sha256": "d2c643dab302070a33564993b5d911935acb219ae6fb4c59d4ba901fbeff5ecb",
       "role": "submission_input_or_master",
@@ -336,7 +336,7 @@
       "bytes": 1488622
     },
     "FINALDOCS/POSTER/FINAL/M_RAG_A1_FINAL_PRINT.pdf": {
-      "sha256": "36d155de5cade95506bf170294287a688eba5504367423a3a24a240c2bdb1134",
+      "sha256": "bfe803be64ba05a1e418ac3a351f8deba119190fc6ccd4e2932c31779a1edf51",
       "hash_method": "raw bytes",
       "baseline_raw_sha256": "2400bad9fd9533c7f8154df7c1bc70545c2f5545bc7728d2629f8da524be8ed7",
       "role": "submission_input_or_master",
@@ -346,7 +346,7 @@
       "bytes": 1101716
     },
     "FINALDOCS/TABLES/TABLES_60Q.xlsx": {
-      "sha256": "1579621ef10757c809ee48389d28f77f6605a4a091ac32b2cb6d9ab8896b79cb",
+      "sha256": "5e52e53a47ae689cccddedc6804a9efd6f52887b29cc8907ca2a15b3067cf683",
       "hash_method": "raw bytes",
       "baseline_raw_sha256": "b08d0cb615d35d68a780239f3cea9c39d91aa9d07ae4e04521ba49070e761fb6",
       "role": "submission_input_or_master",
@@ -1992,21 +1992,21 @@
       "change_note": "2026-10-20: type-faceted individual six-metric profiles, natural comparison headings, zero display gaps and reviewed Hancom v14 delivery"
     },
     "FINALDOCS/POSTER/FINAL/M_RAG_A1_FINAL_PREVIEW.png": {
-      "sha256": "19d2628525efb7788d053af594f11a91aff15f3567e9d8f75c5d9624c21d8faf",
+      "sha256": "8ac0d64fdf5c27a40a34ffa6182aa4ec7566b010cc1e138684be74cf2282a160",
       "hash_method": "raw bytes",
       "role": "submission_input_or_master",
       "change_note": "2026-11-10: v42 department form review (school cover cells, inline Hancom equations, et al. citations, bracketed figure and table references, SCD cases equation, post-hoc type analysis with three type tables, one bold maximum per column, representative-question parallel plots, trimmed figures, compact tables), Hancom v42 delivery; table count 8 in the revision contract follows the split of table 5-2",
       "bytes": 1742715
     },
     "FINALDOCS/POSTER/FINAL/POSTER_TEXT.json": {
-      "sha256": "971ad7cdfae1486883ecfe67dbf23a75cd9056fa9a4ff8680e5a5e4678da38d7",
+      "sha256": "28f9d5d1b9f6554df8bb2a177068ffb07cc5b7d6066b971ad82564e41846cd0c",
       "hash_method": "UTF-8 bytes, CRLF normalized to LF",
       "role": "submission_input_or_master",
       "change_note": "2026-11-10: v42 department form review (school cover cells, inline Hancom equations, et al. citations, bracketed figure and table references, SCD cases equation, post-hoc type analysis with three type tables, one bold maximum per column, representative-question parallel plots, trimmed figures, compact tables), Hancom v42 delivery; table count 8 in the revision contract follows the split of table 5-2",
       "bytes": 5216
     },
     "FINALDOCS/POSTER/FINAL/poster_parallel.png": {
-      "sha256": "ed379871a8613da26a3e714e624345f2315e779397202b21ae9a9992c97a1db3",
+      "sha256": "7c247da8a450a031168f6f99651ee7c76e592797cf7f45b2aa7fe59a45e14424",
       "hash_method": "raw bytes",
       "role": "submission_input_or_master",
       "change_note": "2026-11-10: v42 department form review (school cover cells, inline Hancom equations, et al. citations, bracketed figure and table references, SCD cases equation, post-hoc type analysis with three type tables, one bold maximum per column, representative-question parallel plots, trimmed figures, compact tables), Hancom v42 delivery; table count 8 in the revision contract follows the split of table 5-2",
@@ -2054,7 +2054,7 @@
       "role": "question_group_revision_20261021"
     },
     "FINALDOCS/FIGURES/fig5_3_parallel_numeric.png": {
-      "sha256": "2da0d19944a8601c10e5e49d313c871e1cd4755adc477863aaa58a5629bde549",
+      "sha256": "c630a05f24e16ef7e90b4caa73965f89f24e1636f67987232e977eb6756a6d7c",
       "hash_method": "raw bytes",
       "role": "question_group_revision_20261021",
       "before_prose_sha256": "9d06b46ff158442623a626f77236a5f50f9a5d7cf326f0d0452e2053b1ad6af0",
@@ -2062,7 +2062,7 @@
       "bytes": 142181
     },
     "FINALDOCS/FIGURES/fig5_4_parallel_method.png": {
-      "sha256": "22d4ec9d4ebfa978422d1e3e20a579addb2cd90ed5f0fa46bf836ef264aba2f5",
+      "sha256": "e3bbacd42aa80a6f9e1990e6d4d01f58513f956c0051bfcab82a350df3529297",
       "hash_method": "raw bytes",
       "role": "question_group_revision_20261021",
       "before_prose_sha256": "9d06b46ff158442623a626f77236a5f50f9a5d7cf326f0d0452e2053b1ad6af0",
@@ -2070,7 +2070,7 @@
       "bytes": 155896
     },
     "FINALDOCS/FIGURES/fig5_5_parallel_concept.png": {
-      "sha256": "c6b183c4227c32931b8df4f4948563be8bb0df09cce8ec626de75500d038c382",
+      "sha256": "a2ca3a012d712e5f6e152a2b3466ccb34eced13e6b3d3ef9e138590541ecb334",
       "hash_method": "raw bytes",
       "role": "question_group_revision_20261021",
       "before_prose_sha256": "9d06b46ff158442623a626f77236a5f50f9a5d7cf326f0d0452e2053b1ad6af0",
@@ -2078,7 +2078,7 @@
       "bytes": 112210
     },
     "FINALDOCS/VALIDATION/EDITOR_REVIEW_20261021.json": {
-      "sha256": "1c679fdcb920f988a6c40fe42bbf9798d7c1e6e9e6415b9f4011ba4aebbe5e45",
+      "sha256": "5cd0ac2ffe1c00dc35e9e89b2c4e75e46cfd2cba682c55159c06ca36e8682f1d",
       "hash_method": "UTF-8 bytes, CRLF normalized to LF",
       "role": "question_group_revision_20261021",
       "change_note": "2026-11-10: v42 department form review (school cover cells, inline Hancom equations, et al. citations, bracketed figure and table references, SCD cases equation, post-hoc type analysis with three type tables, one bold maximum per column, representative-question parallel plots, trimmed figures, compact tables), Hancom v42 delivery; table count 8 in the revision contract follows the split of table 5-2"
@@ -2130,31 +2130,31 @@
       "change_note": "2026-11-10: v42 department form review (school cover cells, inline Hancom equations, et al. citations, bracketed figure and table references, SCD cases equation, post-hoc type analysis with three type tables, one bold maximum per column, representative-question parallel plots, trimmed figures, compact tables), Hancom v42 delivery; table count 8 in the revision contract follows the split of table 5-2"
     },
     "FINALDOCS/POSTER/VARIANT_A/M_RAG_A1_FINAL_EDITABLE.pptx": {
-      "sha256": "f181afee50ef4a292502806dc5bdfe70d84bb756e6433bb7a7185ea9b261c38b",
+      "sha256": "22f12ea07e36bd7cab1fe19b5dc5649cd8613030cd1eae075f6fad31a8ecb536",
       "hash_method": "raw bytes",
       "role": "question_group_revision_20261021",
       "change_note": "2026-11-10: v42 department form review; poster table bold follows the thesis rule (one maximum per column) and the type names 수치형, 방법형, 개념과 결과형"
     },
     "FINALDOCS/POSTER/VARIANT_A/M_RAG_A1_FINAL_PRINT.pdf": {
-      "sha256": "b05304133e2a51243eb6ce929b51257e5b947e5f6cb71436c206ce1587ed6d0e",
+      "sha256": "e75f43e8150813312079a5dd027904218f84fd4887df4868d3aa08fccd7622ab",
       "hash_method": "raw bytes",
       "role": "question_group_revision_20261021",
       "change_note": "2026-11-10: v42 department form review; poster table bold follows the thesis rule (one maximum per column) and the type names 수치형, 방법형, 개념과 결과형"
     },
     "FINALDOCS/POSTER/VARIANT_A/M_RAG_A1_FINAL_PREVIEW.png": {
-      "sha256": "d0815057b64743b2b6eedd320b92ddec67e4f7796e435216ec86dbdc8a604eec",
+      "sha256": "1148d27f82684f078f1e8fb86ccc2b55f054be040f4509f7023566d6f8d81718",
       "hash_method": "raw bytes",
       "role": "question_group_revision_20261021",
       "change_note": "2026-11-10: v42 department form review; poster table bold follows the thesis rule (one maximum per column) and the type names 수치형, 방법형, 개념과 결과형"
     },
     "FINALDOCS/POSTER/VARIANT_A/POSTER_TEXT.json": {
-      "sha256": "075eb8514aeb888acae0f06f9c7c13ded606ee37f79123d5e78ff8d9f21c6428",
+      "sha256": "ec3049f8f3fbc6fa14fb2fcd52b606de461d22098042f3a2cc3ddaa7904c1d78",
       "hash_method": "UTF-8 bytes, CRLF normalized to LF",
       "role": "question_group_revision_20261021",
       "change_note": "2026-11-10: v42 department form review; poster table bold follows the thesis rule (one maximum per column) and the type names 수치형, 방법형, 개념과 결과형"
     },
     "FINALDOCS/POSTER/VARIANT_A/M_RAG_A1_FINAL_EDITABLE.svg": {
-      "sha256": "5ca5efb828b7888dcf67664061ce7302f5be33da88ec30faab1e83e34aa4b903",
+      "sha256": "0e5cc9984859657300492168e44ba103552d99f7e35d2904bd39a1d223c82969",
       "hash_method": "UTF-8 bytes, CRLF normalized to LF",
       "role": "question_group_revision_20261021",
       "change_note": "2026-11-10: v42 department form review; poster table bold follows the thesis rule (one maximum per column) and the type names 수치형, 방법형, 개념과 결과형"

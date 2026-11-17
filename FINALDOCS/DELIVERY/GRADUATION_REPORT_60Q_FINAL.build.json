@@ -1129,7 +1129,7 @@
     },
     {
       "kind": "paragraph",
-      "text": "분석은 조건별 평가 결과, 질문 유형별 사후 분석, 대표 질문과 실제 답변의 대조 순서로 진행하였다. 먼저 질문 60개에 대한 여덟 조건의 평균과 표준편차를 지표별로 계산하였다(5.4절). 조건별 결과에서 같은 기법이 질문에 따라 점수를 높이기도 하고 낮추기도 하였으므로, 생성과 평가를 마친 뒤 질문을 답변에 필요한 작업에 따라 세 유형으로 나누어 같은 평균을 다시 계산하였다(5.5절).",
+      "text": "분석은 조건별 평가 결과, 질문 유형별 사후 분석, 대표 질문과 실제 답변의 대조 순서로 진행하였다. 먼저 질문 60개에 대한 여덟 조건의 평균과 표준편차를 지표별로 계산하였다(5.4절). 같은 기법을 적용해도 질문에 따라 점수가 오르거나 내렸다. 생성과 평가를 마친 뒤 답변에 필요한 작업에 따라 질문을 세 유형으로 나누고 유형별 평균을 계산하였다(5.5절).",
       "style": "본문",
       "page_break": false,
       "usage_section": false
@@ -1192,7 +1192,7 @@
     },
     {
       "kind": "paragraph",
-      "text": "질문 60개의 평균이며 괄호 안은 표준편차다. 근거 충실도는 결측이 있는 CAD 2개, SCD 3개 질문을 빼고, 처리 시간은 각 생성 실행의 첫 기록인 2개 질문을 빼고 계산하였다. 근거 충실도, 문맥 정밀도, 문맥 재현율은 조건 1, 2, 3, 5를 영어 검색 결과로, 조건 4, 6, 7, 8을 한국어 번역 검색 결과로 평가하였다. 굵은 값은 각 지표에서 8개 조건 중 가장 높은 값이다. 미적용과 CAD, SCD와 CAD+SCD는 각각 질문 60개 모두에서 같은 입력 구간으로 평가하였으므로, 두 쌍의 문맥 정밀도와 문맥 재현율 차이는 평가 모델이 같은 입력을 다르게 판정한 데서 생겼다.",
+      "text": "질문 60개의 평균이며 괄호 안은 표준편차다. 근거 충실도는 결측이 있는 CAD 2개, SCD 3개 질문을 빼고, 처리 시간은 각 생성 실행의 첫 기록인 2개 질문을 빼고 계산하였다. 근거 충실도, 문맥 정밀도, 문맥 재현율은 조건 1, 2, 3, 5를 영어 검색 결과로, 조건 4, 6, 7, 8을 한국어 번역 검색 결과로 평가하였다. 처리 시간을 제외한 각 열에서 반올림 전 평균이 가장 높은 값 하나를 굵게 표시하였다. 평균이 같으면 조건 번호가 앞선 값을 표시하였다. 미적용과 CAD, SCD와 CAD+SCD는 각각 질문 60개 모두에서 같은 입력 구간으로 평가하였으므로, 두 쌍의 문맥 정밀도와 문맥 재현율 차이는 평가 모델이 같은 입력을 다르게 판정한 데서 생겼다.",
       "style": "본문",
       "page_break": false,
       "usage_section": false
@@ -1241,7 +1241,7 @@
     },
     {
       "kind": "paragraph",
-      "text": "5.4절의 조건별 평균에서 같은 기법이 질문에 따라 점수를 높이기도 하고 낮추기도 하였다. 이 차이가 질문이 요구하는 작업과 관련되는지 확인하기 위해, 생성과 평가를 마친 뒤 질문 60개를 검토하여 유형으로 나누고 결과를 다시 집계하는 사후 분석을 수행하였다.",
+      "text": "같은 기법을 적용해도 질문별 점수 변화의 방향과 크기가 달랐다. 이 차이가 질문이 요구하는 작업과 관련되는지 확인하기 위해, 생성과 평가를 마친 뒤 질문 60개를 검토하여 유형으로 나누고 결과를 다시 집계하는 사후 분석을 수행하였다.",
       "style": "본문",
       "page_break": false,
       "usage_section": false
@@ -1297,7 +1297,7 @@
     },
     {
       "kind": "paragraph",
-      "text": "근거 충실도는 결측 질문을, 처리 시간은 각 생성 실행의 첫 기록인 2개 질문을 빼고 계산하였다. 굵은 값은 각 지표에서 8개 조건 중 가장 높은 값이다.",
+      "text": "근거 충실도는 결측 질문을, 처리 시간은 각 생성 실행의 첫 기록인 2개 질문을 빼고 계산하였다. 처리 시간을 제외한 각 열에서 반올림 전 평균이 가장 높은 값 하나를 굵게 표시하였다. 평균이 같으면 조건 번호가 앞선 값을 표시하였다.",
       "style": "본문",
       "page_break": false,
       "usage_section": false
@@ -1311,7 +1311,7 @@
     },
     {
       "kind": "paragraph",
-      "text": "근거 충실도는 결측 질문을, 처리 시간은 각 생성 실행의 첫 기록인 2개 질문을 빼고 계산하였다. 굵은 값은 각 지표에서 8개 조건 중 가장 높은 값이다.",
+      "text": "근거 충실도는 결측 질문을, 처리 시간은 각 생성 실행의 첫 기록인 2개 질문을 빼고 계산하였다. 처리 시간을 제외한 각 열에서 반올림 전 평균이 가장 높은 값 하나를 굵게 표시하였다. 평균이 같으면 조건 번호가 앞선 값을 표시하였다.",
       "style": "본문",
       "page_break": false,
       "usage_section": false
@@ -1325,7 +1325,7 @@
     },
     {
       "kind": "paragraph",
-      "text": "근거 충실도는 결측 질문을, 처리 시간은 각 생성 실행의 첫 기록인 2개 질문을 빼고 계산하였다. 굵은 값은 각 지표에서 8개 조건 중 가장 높은 값이다.",
+      "text": "근거 충실도는 결측 질문을, 처리 시간은 각 생성 실행의 첫 기록인 2개 질문을 빼고 계산하였다. 처리 시간을 제외한 각 열에서 반올림 전 평균이 가장 높은 값 하나를 굵게 표시하였다. 평균이 같으면 조건 번호가 앞선 값을 표시하였다.",
       "style": "본문",
       "page_break": false,
       "usage_section": false
@@ -1346,7 +1346,7 @@
     },
     {
       "kind": "paragraph",
-      "text": "유형별 평균의 경향이 개별 질문에서 어떻게 나타나는지 보기 위해, 유형마다 여덟 조건의 다섯 지표 값이 모두 0보다 큰 질문 가운데 조건별 점수가 유형 평균에 가장 가까운 질문 하나를 대표 질문으로 골라 평행좌표로 그렸다. 가까운 정도는 여덟 조건과 다섯 지표의 40개 값에서 질문과 유형 평균의 차이를 제곱 평균한 값의 제곱근으로 계산하였다. [그림 5-3]부터 [그림 5-5]까지에서 선 하나는 한 조건이며, 선의 색은 HyDE와 CAD의 적용 여부를, 점선은 SCD 적용을 나타낸다.",
+      "text": "유형별 평균의 경향이 개별 질문에서 어떻게 나타나는지 보기 위해, 유형마다 여덟 조건의 다섯 지표 값이 모두 0보다 큰 질문 가운데 조건별 점수가 유형 평균에 가장 가까운 질문 하나를 대표 질문으로 골라 평행좌표로 그렸다. 가까운 정도는 여덟 조건과 다섯 지표의 40개 점수에서 질문 점수와 유형 평균 사이의 제곱평균제곱근 오차로 계산하였다. [그림 5-3]부터 [그림 5-5]까지에서 선 하나는 한 조건이며, 선의 색은 HyDE와 CAD의 적용 여부를, 실선은 SCD 미적용, 점선은 SCD 적용 조건이다. 근거 충실도, 문맥 정밀도, 문맥 재현율은 평가 근거의 언어가 같은 조건끼리 비교하였다.",
       "style": "본문",
       "page_break": false,
       "usage_section": false
@@ -2608,10 +2608,6 @@
           2
         ],
         [
-          2,
-          4
-        ],
-        [
           4,
           3
         ],
@@ -2774,20 +2770,12 @@
           2
         ],
         [
-          5,
-          4
-        ],
-        [
           6,
           3
         ],
         [
           6,
           5
-        ],
-        [
-          8,
-          1
         ]
       ],
       "column_fractions": [
@@ -2946,10 +2934,6 @@
         [
           8,
           3
-        ],
-        [
-          8,
-          4
         ]
       ],
       "column_fractions": [
@@ -3102,28 +3086,12 @@
           2
         ],
         [
-          3,
-          4
-        ],
-        [
           4,
           3
         ],
         [
-          4,
-          4
-        ],
-        [
-          6,
-          4
-        ],
-        [
           6,
           5
-        ],
-        [
-          8,
-          4
         ]
       ],
       "column_fractions": [
@@ -4342,42 +4310,42 @@
       "kind": "picture",
       "path": "FINALDOCS/FIGURES/fig5_3_parallel_numeric.png",
       "fraction": 1.0,
-      "sha256": "2da0d19944a8601c10e5e49d313c871e1cd4755adc477863aaa58a5629bde549",
+      "sha256": "c630a05f24e16ef7e90b4caa73965f89f24e1636f67987232e977eb6756a6d7c",
       "pixels": [
-        1768,
-        774
+        1764,
+        809
       ],
       "size": [
         42522,
-        18615
+        19501
       ]
     },
     {
       "kind": "picture",
       "path": "FINALDOCS/FIGURES/fig5_4_parallel_method.png",
       "fraction": 1.0,
-      "sha256": "22d4ec9d4ebfa978422d1e3e20a579addb2cd90ed5f0fa46bf836ef264aba2f5",
+      "sha256": "e3bbacd42aa80a6f9e1990e6d4d01f58513f956c0051bfcab82a350df3529297",
       "pixels": [
-        1768,
-        774
+        1764,
+        878
       ],
       "size": [
         42522,
-        18615
+        21165
       ]
     },
     {
       "kind": "picture",
       "path": "FINALDOCS/FIGURES/fig5_5_parallel_concept.png",
       "fraction": 1.0,
-      "sha256": "c6b183c4227c32931b8df4f4948563be8bb0df09cce8ec626de75500d038c382",
+      "sha256": "a2ca3a012d712e5f6e152a2b3466ccb34eced13e6b3d3ef9e138590541ecb334",
       "pixels": [
-        1768,
-        774
+        1764,
+        878
       ],
       "size": [
         42522,
-        18615
+        21165
       ]
     }
   ],
@@ -4392,1759 +4360,1759 @@
   "layout": [
     {
       "role": "chapter",
-      "paragraph_id": "292200942",
+      "paragraph_id": "802711775",
       "paraPrIDRef": "23",
       "styleIDRef": "4"
     },
     {
       "role": "body",
-      "paragraph_id": "579043252",
+      "paragraph_id": "1029710556",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "section",
-      "paragraph_id": "1006700733",
+      "paragraph_id": "428890513",
       "paraPrIDRef": "28",
       "styleIDRef": "5"
     },
     {
       "role": "body",
-      "paragraph_id": "1655846102",
+      "paragraph_id": "1604328562",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "856978941",
+      "paragraph_id": "1474620074",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "836776874",
+      "paragraph_id": "1276024188",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "120894117",
+      "paragraph_id": "79829510",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "857335132",
+      "paragraph_id": "1765765694",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "picture",
-      "paragraph_id": "691173828",
+      "paragraph_id": "604084704",
       "paraPrIDRef": "30",
       "styleIDRef": "19"
     },
     {
       "role": "figure_caption",
-      "paragraph_id": "91332166",
+      "paragraph_id": "37337328",
       "paraPrIDRef": "24",
       "styleIDRef": "18"
     },
     {
       "role": "section",
-      "paragraph_id": "1846753342",
+      "paragraph_id": "1082523587",
       "paraPrIDRef": "28",
       "styleIDRef": "5"
     },
     {
       "role": "body",
-      "paragraph_id": "1561684911",
+      "paragraph_id": "2118152551",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "2006078151",
+      "paragraph_id": "952503603",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "section",
-      "paragraph_id": "1970101886",
+      "paragraph_id": "1698509469",
       "paraPrIDRef": "28",
       "styleIDRef": "5"
     },
     {
       "role": "body",
-      "paragraph_id": "2077458316",
+      "paragraph_id": "1965387648",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "1570501307",
+      "paragraph_id": "1044379751",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "875610665",
+      "paragraph_id": "2003544635",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "144227943",
+      "paragraph_id": "712203692",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "546814475",
+      "paragraph_id": "2108961794",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "chapter",
-      "paragraph_id": "218833066",
+      "paragraph_id": "1030277751",
       "paraPrIDRef": "23",
       "styleIDRef": "4"
     },
     {
       "role": "body",
-      "paragraph_id": "1064530829",
+      "paragraph_id": "651587499",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "section",
-      "paragraph_id": "98605488",
+      "paragraph_id": "1618743585",
       "paraPrIDRef": "28",
       "styleIDRef": "5"
     },
     {
       "role": "body",
-      "paragraph_id": "117743484",
+      "paragraph_id": "1093853639",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "picture",
-      "paragraph_id": "1079899772",
+      "paragraph_id": "1159471459",
       "paraPrIDRef": "30",
       "styleIDRef": "19"
     },
     {
       "role": "figure_caption",
-      "paragraph_id": "1251163091",
+      "paragraph_id": "607261341",
       "paraPrIDRef": "24",
       "styleIDRef": "18"
     },
     {
       "role": "body",
-      "paragraph_id": "303881515",
+      "paragraph_id": "1938471628",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "equation",
-      "paragraph_id": "582556968",
+      "paragraph_id": "2043979614",
       "paraPrIDRef": "19",
       "styleIDRef": "19"
     },
     {
       "role": "equation",
-      "paragraph_id": "198029895",
+      "paragraph_id": "1410973176",
       "paraPrIDRef": "19",
       "styleIDRef": "19"
     },
     {
       "role": "section",
-      "paragraph_id": "423231062",
+      "paragraph_id": "1194005862",
       "paraPrIDRef": "28",
       "styleIDRef": "5"
     },
     {
       "role": "body",
-      "paragraph_id": "1977079319",
+      "paragraph_id": "572065464",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "1745070481",
+      "paragraph_id": "1745809771",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "equation",
-      "paragraph_id": "651100715",
+      "paragraph_id": "1223638213",
       "paraPrIDRef": "19",
       "styleIDRef": "19"
     },
     {
       "role": "body",
-      "paragraph_id": "636167098",
+      "paragraph_id": "1730172981",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "section",
-      "paragraph_id": "1090792339",
+      "paragraph_id": "449469450",
       "paraPrIDRef": "28",
       "styleIDRef": "5"
     },
     {
       "role": "body",
-      "paragraph_id": "22037650",
+      "paragraph_id": "1641693712",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "picture",
-      "paragraph_id": "1843326117",
+      "paragraph_id": "722961652",
       "paraPrIDRef": "30",
       "styleIDRef": "19"
     },
     {
       "role": "figure_caption",
-      "paragraph_id": "226958408",
+      "paragraph_id": "1767635284",
       "paraPrIDRef": "24",
       "styleIDRef": "18"
     },
     {
       "role": "body",
-      "paragraph_id": "1469319645",
+      "paragraph_id": "2139826634",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "section",
-      "paragraph_id": "284993151",
+      "paragraph_id": "1919076233",
       "paraPrIDRef": "28",
       "styleIDRef": "5"
     },
     {
       "role": "body",
-      "paragraph_id": "1255497915",
+      "paragraph_id": "1602454163",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "524515616",
+      "paragraph_id": "373387456",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "equation",
-      "paragraph_id": "1910260965",
+      "paragraph_id": "886287089",
       "paraPrIDRef": "19",
       "styleIDRef": "19"
     },
     {
       "role": "body",
-      "paragraph_id": "1329889805",
+      "paragraph_id": "874563604",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "picture",
-      "paragraph_id": "76117141",
+      "paragraph_id": "147272141",
       "paraPrIDRef": "30",
       "styleIDRef": "19"
     },
     {
       "role": "figure_caption",
-      "paragraph_id": "1171208946",
+      "paragraph_id": "906422872",
       "paraPrIDRef": "24",
       "styleIDRef": "18"
     },
     {
       "role": "section",
-      "paragraph_id": "630253280",
+      "paragraph_id": "2146830820",
       "paraPrIDRef": "28",
       "styleIDRef": "5"
     },
     {
       "role": "body",
-      "paragraph_id": "766149270",
+      "paragraph_id": "1348416229",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "picture",
-      "paragraph_id": "81423790",
+      "paragraph_id": "2029836430",
       "paraPrIDRef": "30",
       "styleIDRef": "19"
     },
     {
       "role": "figure_caption",
-      "paragraph_id": "160848668",
+      "paragraph_id": "1469093888",
       "paraPrIDRef": "24",
       "styleIDRef": "18"
     },
     {
       "role": "body",
-      "paragraph_id": "821897030",
+      "paragraph_id": "1890503813",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "equation",
-      "paragraph_id": "212998324",
+      "paragraph_id": "1112623928",
       "paraPrIDRef": "19",
       "styleIDRef": "19"
     },
     {
       "role": "section",
-      "paragraph_id": "619573535",
+      "paragraph_id": "1649325945",
       "paraPrIDRef": "28",
       "styleIDRef": "5"
     },
     {
       "role": "body",
-      "paragraph_id": "327191443",
+      "paragraph_id": "471166420",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "section",
-      "paragraph_id": "1277825591",
+      "paragraph_id": "146468031",
       "paraPrIDRef": "28",
       "styleIDRef": "5"
     },
     {
       "role": "body",
-      "paragraph_id": "782781102",
+      "paragraph_id": "596457139",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "777258829",
+      "paragraph_id": "1986328709",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "739102071",
+      "paragraph_id": "1167088642",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "table_caption",
-      "paragraph_id": "1595849038",
+      "paragraph_id": "313516095",
       "paraPrIDRef": "31",
       "styleIDRef": "15"
     },
     {
       "role": "table",
-      "paragraph_id": "1500343519",
+      "paragraph_id": "19070070",
       "paraPrIDRef": "20",
       "styleIDRef": "17"
     },
     {
       "role": "chapter",
-      "paragraph_id": "1125718279",
+      "paragraph_id": "384920208",
       "paraPrIDRef": "23",
       "styleIDRef": "4"
     },
     {
       "role": "body",
-      "paragraph_id": "2103859575",
+      "paragraph_id": "1652786023",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "section",
-      "paragraph_id": "957223918",
+      "paragraph_id": "1637146949",
       "paraPrIDRef": "28",
       "styleIDRef": "5"
     },
     {
       "role": "body",
-      "paragraph_id": "1053327907",
+      "paragraph_id": "170428451",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "section",
-      "paragraph_id": "980744216",
+      "paragraph_id": "63357294",
       "paraPrIDRef": "28",
       "styleIDRef": "5"
     },
     {
       "role": "body",
-      "paragraph_id": "1366190964",
+      "paragraph_id": "1458165405",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "799548250",
+      "paragraph_id": "20093598",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "section",
-      "paragraph_id": "1941115362",
+      "paragraph_id": "1921634557",
       "paraPrIDRef": "28",
       "styleIDRef": "5"
     },
     {
       "role": "body",
-      "paragraph_id": "1246335877",
+      "paragraph_id": "239554092",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "table_caption",
-      "paragraph_id": "1742819164",
+      "paragraph_id": "148921699",
       "paraPrIDRef": "31",
       "styleIDRef": "15"
     },
     {
       "role": "table",
-      "paragraph_id": "398712791",
+      "paragraph_id": "648632698",
       "paraPrIDRef": "20",
       "styleIDRef": "17"
     },
     {
       "role": "body",
-      "paragraph_id": "1419285855",
+      "paragraph_id": "349724573",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "1376072584",
+      "paragraph_id": "1661220066",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "346045173",
+      "paragraph_id": "1786528936",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "chapter",
-      "paragraph_id": "1470759002",
+      "paragraph_id": "256067228",
       "paraPrIDRef": "23",
       "styleIDRef": "4"
     },
     {
       "role": "body",
-      "paragraph_id": "1412984319",
+      "paragraph_id": "1498900128",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "section",
-      "paragraph_id": "1944379174",
+      "paragraph_id": "2085554410",
       "paraPrIDRef": "28",
       "styleIDRef": "5"
     },
     {
       "role": "body",
-      "paragraph_id": "1168003164",
+      "paragraph_id": "396035405",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "table_caption",
-      "paragraph_id": "191814964",
+      "paragraph_id": "153368682",
       "paraPrIDRef": "31",
       "styleIDRef": "15"
     },
     {
       "role": "table",
-      "paragraph_id": "1187240165",
+      "paragraph_id": "1851408581",
       "paraPrIDRef": "20",
       "styleIDRef": "17"
     },
     {
       "role": "body",
-      "paragraph_id": "537944510",
+      "paragraph_id": "1361797696",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "section",
-      "paragraph_id": "630820849",
+      "paragraph_id": "2039366865",
       "paraPrIDRef": "28",
       "styleIDRef": "5"
     },
     {
       "role": "body",
-      "paragraph_id": "98356503",
+      "paragraph_id": "599237933",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "635001745",
+      "paragraph_id": "1577814916",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "1489428502",
+      "paragraph_id": "1836497994",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "picture",
-      "paragraph_id": "2084942792",
+      "paragraph_id": "1202268915",
       "paraPrIDRef": "30",
       "styleIDRef": "19"
     },
     {
       "role": "figure_caption",
-      "paragraph_id": "591344165",
+      "paragraph_id": "895542093",
       "paraPrIDRef": "24",
       "styleIDRef": "18"
     },
     {
       "role": "section",
-      "paragraph_id": "1192871225",
+      "paragraph_id": "1230931704",
       "paraPrIDRef": "28",
       "styleIDRef": "5"
     },
     {
       "role": "body",
-      "paragraph_id": "1222976303",
+      "paragraph_id": "1880283889",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "1129575381",
+      "paragraph_id": "1237273570",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "1395099889",
+      "paragraph_id": "235216985",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "picture",
-      "paragraph_id": "1056359163",
+      "paragraph_id": "2652666",
       "paraPrIDRef": "30",
       "styleIDRef": "19"
     },
     {
       "role": "figure_caption",
-      "paragraph_id": "417805270",
+      "paragraph_id": "350593116",
       "paraPrIDRef": "24",
       "styleIDRef": "18"
     },
     {
       "role": "chapter",
-      "paragraph_id": "665020029",
+      "paragraph_id": "1441671018",
       "paraPrIDRef": "23",
       "styleIDRef": "4"
     },
     {
       "role": "body",
-      "paragraph_id": "184076002",
+      "paragraph_id": "436453003",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "section",
-      "paragraph_id": "1933478139",
+      "paragraph_id": "1411513087",
       "paraPrIDRef": "28",
       "styleIDRef": "5"
     },
     {
       "role": "body",
-      "paragraph_id": "2102541483",
+      "paragraph_id": "2002733755",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "1569261244",
+      "paragraph_id": "1528268411",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "section",
-      "paragraph_id": "2019940947",
+      "paragraph_id": "96377544",
       "paraPrIDRef": "28",
       "styleIDRef": "5"
     },
     {
       "role": "body",
-      "paragraph_id": "1580393228",
+      "paragraph_id": "130959461",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "1345373255",
+      "paragraph_id": "1711961671",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "179529000",
+      "paragraph_id": "1633917236",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "1592799715",
+      "paragraph_id": "1990993331",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "equation",
-      "paragraph_id": "1292192609",
+      "paragraph_id": "925502204",
       "paraPrIDRef": "19",
       "styleIDRef": "19"
     },
     {
       "role": "body",
-      "paragraph_id": "1106719930",
+      "paragraph_id": "2059571239",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "584125948",
-      "paraPrIDRef": "27",
-      "styleIDRef": "3"
-    },
-    {
-      "role": "picture",
-      "paragraph_id": "1529855838",
-      "paraPrIDRef": "30",
-      "styleIDRef": "19"
-    },
-    {
-      "role": "figure_caption",
-      "paragraph_id": "1885606529",
-      "paraPrIDRef": "24",
-      "styleIDRef": "18"
-    },
-    {
-      "role": "body",
-      "paragraph_id": "1835248496",
+      "paragraph_id": "308659586",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "picture",
-      "paragraph_id": "419765294",
+      "paragraph_id": "945857771",
       "paraPrIDRef": "30",
       "styleIDRef": "19"
     },
     {
       "role": "figure_caption",
-      "paragraph_id": "291290398",
+      "paragraph_id": "654990803",
+      "paraPrIDRef": "24",
+      "styleIDRef": "18"
+    },
+    {
+      "role": "body",
+      "paragraph_id": "358888570",
+      "paraPrIDRef": "27",
+      "styleIDRef": "3"
+    },
+    {
+      "role": "picture",
+      "paragraph_id": "1678931195",
+      "paraPrIDRef": "30",
+      "styleIDRef": "19"
+    },
+    {
+      "role": "figure_caption",
+      "paragraph_id": "292343141",
       "paraPrIDRef": "24",
       "styleIDRef": "18"
     },
     {
       "role": "section",
-      "paragraph_id": "275084826",
+      "paragraph_id": "166764615",
       "paraPrIDRef": "28",
       "styleIDRef": "5"
     },
     {
       "role": "body",
-      "paragraph_id": "1164202807",
+      "paragraph_id": "217732513",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "1880283558",
+      "paragraph_id": "1939668028",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "689482725",
+      "paragraph_id": "1774942817",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "1076555839",
+      "paragraph_id": "1964888975",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "section",
-      "paragraph_id": "1995563488",
+      "paragraph_id": "460931099",
       "paraPrIDRef": "28",
       "styleIDRef": "5"
     },
     {
       "role": "body",
-      "paragraph_id": "403619196",
+      "paragraph_id": "1775201017",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "70718813",
+      "paragraph_id": "1202757602",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "1714958870",
+      "paragraph_id": "1816127412",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "table_caption",
-      "paragraph_id": "798155396",
+      "paragraph_id": "1337708476",
       "paraPrIDRef": "31",
       "styleIDRef": "15"
     },
     {
       "role": "table",
-      "paragraph_id": "928232556",
+      "paragraph_id": "926727509",
       "paraPrIDRef": "20",
       "styleIDRef": "17"
     },
     {
       "role": "body",
-      "paragraph_id": "1398380497",
+      "paragraph_id": "65064806",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "1834764324",
+      "paragraph_id": "1919141056",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "314057819",
+      "paragraph_id": "620087531",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "393422929",
+      "paragraph_id": "793042429",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "1185762650",
+      "paragraph_id": "1538190794",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "346821687",
+      "paragraph_id": "1453213158",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "section",
-      "paragraph_id": "524095229",
+      "paragraph_id": "1522938419",
       "paraPrIDRef": "28",
       "styleIDRef": "5"
     },
     {
       "role": "body",
-      "paragraph_id": "2052158381",
+      "paragraph_id": "1980434713",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "1692595931",
+      "paragraph_id": "1080401762",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "1441511298",
+      "paragraph_id": "791996565",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "565617058",
+      "paragraph_id": "43708450",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "196921143",
+      "paragraph_id": "1441786839",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "1332893927",
+      "paragraph_id": "1853213421",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "478362278",
+      "paragraph_id": "854298568",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "table_caption",
-      "paragraph_id": "296074078",
+      "paragraph_id": "387068818",
       "paraPrIDRef": "31",
       "styleIDRef": "15"
     },
     {
       "role": "table",
-      "paragraph_id": "1003221608",
+      "paragraph_id": "1817705902",
       "paraPrIDRef": "20",
       "styleIDRef": "17"
     },
     {
       "role": "body",
-      "paragraph_id": "1689281500",
+      "paragraph_id": "898089621",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "table_caption",
-      "paragraph_id": "834248705",
+      "paragraph_id": "409970823",
       "paraPrIDRef": "31",
       "styleIDRef": "15"
     },
     {
       "role": "table",
-      "paragraph_id": "2137856184",
+      "paragraph_id": "1626862050",
       "paraPrIDRef": "20",
       "styleIDRef": "17"
     },
     {
       "role": "body",
-      "paragraph_id": "508847098",
+      "paragraph_id": "1434483296",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "table_caption",
-      "paragraph_id": "1912040830",
+      "paragraph_id": "2038931513",
       "paraPrIDRef": "31",
       "styleIDRef": "15"
     },
     {
       "role": "table",
-      "paragraph_id": "648914991",
+      "paragraph_id": "855662293",
       "paraPrIDRef": "20",
       "styleIDRef": "17"
     },
     {
       "role": "body",
-      "paragraph_id": "1479030145",
+      "paragraph_id": "385502780",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "1646679426",
-      "paraPrIDRef": "27",
-      "styleIDRef": "3"
-    },
-    {
-      "role": "section",
-      "paragraph_id": "153600604",
-      "paraPrIDRef": "28",
-      "styleIDRef": "5"
-    },
-    {
-      "role": "body",
-      "paragraph_id": "607622534",
-      "paraPrIDRef": "27",
-      "styleIDRef": "3"
-    },
-    {
-      "role": "body",
-      "paragraph_id": "1919838946",
-      "paraPrIDRef": "27",
-      "styleIDRef": "3"
-    },
-    {
-      "role": "body",
-      "paragraph_id": "615728488",
-      "paraPrIDRef": "27",
-      "styleIDRef": "3"
-    },
-    {
-      "role": "body",
-      "paragraph_id": "1560173394",
-      "paraPrIDRef": "27",
-      "styleIDRef": "3"
-    },
-    {
-      "role": "body",
-      "paragraph_id": "1833724833",
-      "paraPrIDRef": "27",
-      "styleIDRef": "3"
-    },
-    {
-      "role": "picture",
-      "paragraph_id": "674914107",
-      "paraPrIDRef": "30",
-      "styleIDRef": "19"
-    },
-    {
-      "role": "figure_caption",
-      "paragraph_id": "979968721",
-      "paraPrIDRef": "24",
-      "styleIDRef": "18"
-    },
-    {
-      "role": "picture",
-      "paragraph_id": "1360662537",
-      "paraPrIDRef": "30",
-      "styleIDRef": "19"
-    },
-    {
-      "role": "figure_caption",
-      "paragraph_id": "1873286522",
-      "paraPrIDRef": "24",
-      "styleIDRef": "18"
-    },
-    {
-      "role": "picture",
-      "paragraph_id": "2081157036",
-      "paraPrIDRef": "30",
-      "styleIDRef": "19"
-    },
-    {
-      "role": "figure_caption",
-      "paragraph_id": "1955449613",
-      "paraPrIDRef": "24",
-      "styleIDRef": "18"
-    },
-    {
-      "role": "section",
-      "paragraph_id": "1445465884",
-      "paraPrIDRef": "28",
-      "styleIDRef": "5"
-    },
-    {
-      "role": "body",
-      "paragraph_id": "79546143",
-      "paraPrIDRef": "27",
-      "styleIDRef": "3"
-    },
-    {
-      "role": "body",
-      "paragraph_id": "707610602",
-      "paraPrIDRef": "27",
-      "styleIDRef": "3"
-    },
-    {
-      "role": "body",
-      "paragraph_id": "1006827842",
-      "paraPrIDRef": "27",
-      "styleIDRef": "3"
-    },
-    {
-      "role": "body",
-      "paragraph_id": "1557576455",
-      "paraPrIDRef": "27",
-      "styleIDRef": "3"
-    },
-    {
-      "role": "body",
-      "paragraph_id": "1909456488",
-      "paraPrIDRef": "27",
-      "styleIDRef": "3"
-    },
-    {
-      "role": "body",
-      "paragraph_id": "1999389911",
-      "paraPrIDRef": "27",
-      "styleIDRef": "3"
-    },
-    {
-      "role": "body",
-      "paragraph_id": "2039240433",
-      "paraPrIDRef": "27",
-      "styleIDRef": "3"
-    },
-    {
-      "role": "body",
-      "paragraph_id": "2037559117",
-      "paraPrIDRef": "27",
-      "styleIDRef": "3"
-    },
-    {
-      "role": "body",
-      "paragraph_id": "895273035",
+      "paragraph_id": "431685016",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "section",
-      "paragraph_id": "2101971706",
+      "paragraph_id": "736216243",
       "paraPrIDRef": "28",
       "styleIDRef": "5"
     },
     {
       "role": "body",
-      "paragraph_id": "929322960",
+      "paragraph_id": "1790921277",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "219887450",
+      "paragraph_id": "1191312369",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "1393938921",
+      "paragraph_id": "235144932",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "1833727290",
+      "paragraph_id": "142445355",
+      "paraPrIDRef": "27",
+      "styleIDRef": "3"
+    },
+    {
+      "role": "body",
+      "paragraph_id": "1089124893",
+      "paraPrIDRef": "27",
+      "styleIDRef": "3"
+    },
+    {
+      "role": "picture",
+      "paragraph_id": "1932991926",
+      "paraPrIDRef": "30",
+      "styleIDRef": "19"
+    },
+    {
+      "role": "figure_caption",
+      "paragraph_id": "1400512945",
+      "paraPrIDRef": "24",
+      "styleIDRef": "18"
+    },
+    {
+      "role": "picture",
+      "paragraph_id": "1147700897",
+      "paraPrIDRef": "30",
+      "styleIDRef": "19"
+    },
+    {
+      "role": "figure_caption",
+      "paragraph_id": "1175827690",
+      "paraPrIDRef": "24",
+      "styleIDRef": "18"
+    },
+    {
+      "role": "picture",
+      "paragraph_id": "1865258328",
+      "paraPrIDRef": "30",
+      "styleIDRef": "19"
+    },
+    {
+      "role": "figure_caption",
+      "paragraph_id": "160598201",
+      "paraPrIDRef": "24",
+      "styleIDRef": "18"
+    },
+    {
+      "role": "section",
+      "paragraph_id": "1368322845",
+      "paraPrIDRef": "28",
+      "styleIDRef": "5"
+    },
+    {
+      "role": "body",
+      "paragraph_id": "1956530712",
+      "paraPrIDRef": "27",
+      "styleIDRef": "3"
+    },
+    {
+      "role": "body",
+      "paragraph_id": "1246270488",
+      "paraPrIDRef": "27",
+      "styleIDRef": "3"
+    },
+    {
+      "role": "body",
+      "paragraph_id": "75283380",
+      "paraPrIDRef": "27",
+      "styleIDRef": "3"
+    },
+    {
+      "role": "body",
+      "paragraph_id": "922796834",
+      "paraPrIDRef": "27",
+      "styleIDRef": "3"
+    },
+    {
+      "role": "body",
+      "paragraph_id": "2095259982",
+      "paraPrIDRef": "27",
+      "styleIDRef": "3"
+    },
+    {
+      "role": "body",
+      "paragraph_id": "663929060",
+      "paraPrIDRef": "27",
+      "styleIDRef": "3"
+    },
+    {
+      "role": "body",
+      "paragraph_id": "249535879",
+      "paraPrIDRef": "27",
+      "styleIDRef": "3"
+    },
+    {
+      "role": "body",
+      "paragraph_id": "1320461860",
+      "paraPrIDRef": "27",
+      "styleIDRef": "3"
+    },
+    {
+      "role": "body",
+      "paragraph_id": "1794682745",
+      "paraPrIDRef": "27",
+      "styleIDRef": "3"
+    },
+    {
+      "role": "section",
+      "paragraph_id": "1797589591",
+      "paraPrIDRef": "28",
+      "styleIDRef": "5"
+    },
+    {
+      "role": "body",
+      "paragraph_id": "613441790",
+      "paraPrIDRef": "27",
+      "styleIDRef": "3"
+    },
+    {
+      "role": "body",
+      "paragraph_id": "467904082",
+      "paraPrIDRef": "27",
+      "styleIDRef": "3"
+    },
+    {
+      "role": "body",
+      "paragraph_id": "1349587987",
+      "paraPrIDRef": "27",
+      "styleIDRef": "3"
+    },
+    {
+      "role": "body",
+      "paragraph_id": "1310562073",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "chapter",
-      "paragraph_id": "1097655971",
+      "paragraph_id": "1743464725",
       "paraPrIDRef": "23",
       "styleIDRef": "4"
     },
     {
       "role": "body",
-      "paragraph_id": "857847926",
+      "paragraph_id": "612699881",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "section",
-      "paragraph_id": "1369198066",
+      "paragraph_id": "1916319806",
       "paraPrIDRef": "28",
       "styleIDRef": "5"
     },
     {
       "role": "body",
-      "paragraph_id": "989629737",
+      "paragraph_id": "1938805782",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "1255845106",
+      "paragraph_id": "218852683",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "1537332362",
+      "paragraph_id": "1160029656",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "970399928",
+      "paragraph_id": "2109165654",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "section",
-      "paragraph_id": "1771812136",
+      "paragraph_id": "763805064",
       "paraPrIDRef": "28",
       "styleIDRef": "5"
     },
     {
       "role": "body",
-      "paragraph_id": "1436433916",
+      "paragraph_id": "1708655973",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "490261173",
+      "paragraph_id": "2044361643",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "section",
-      "paragraph_id": "364852586",
+      "paragraph_id": "404251160",
       "paraPrIDRef": "28",
       "styleIDRef": "5"
     },
     {
       "role": "body",
-      "paragraph_id": "1432134339",
+      "paragraph_id": "1781229920",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "chapter",
-      "paragraph_id": "2140493141",
+      "paragraph_id": "1004518288",
       "paraPrIDRef": "5",
       "styleIDRef": "13"
     },
     {
       "role": "reference",
-      "paragraph_id": "1027930193",
+      "paragraph_id": "452644705",
       "paraPrIDRef": "16",
       "styleIDRef": "14"
     },
     {
       "role": "reference",
-      "paragraph_id": "2091092157",
+      "paragraph_id": "1961171237",
       "paraPrIDRef": "16",
       "styleIDRef": "14"
     },
     {
       "role": "reference",
-      "paragraph_id": "1939300209",
+      "paragraph_id": "1983827601",
       "paraPrIDRef": "16",
       "styleIDRef": "14"
     },
     {
       "role": "reference",
-      "paragraph_id": "1435198620",
+      "paragraph_id": "2134672278",
       "paraPrIDRef": "16",
       "styleIDRef": "14"
     },
     {
       "role": "reference",
-      "paragraph_id": "1456785330",
+      "paragraph_id": "598352079",
       "paraPrIDRef": "16",
       "styleIDRef": "14"
     },
     {
       "role": "reference",
-      "paragraph_id": "1034845190",
+      "paragraph_id": "1651793675",
       "paraPrIDRef": "16",
       "styleIDRef": "14"
     },
     {
       "role": "reference",
-      "paragraph_id": "1640289177",
+      "paragraph_id": "1538683496",
       "paraPrIDRef": "16",
       "styleIDRef": "14"
     },
     {
       "role": "reference",
-      "paragraph_id": "1076760936",
+      "paragraph_id": "17161282",
       "paraPrIDRef": "16",
       "styleIDRef": "14"
     },
     {
       "role": "reference",
-      "paragraph_id": "1520264756",
+      "paragraph_id": "2145639625",
       "paraPrIDRef": "16",
       "styleIDRef": "14"
     },
     {
       "role": "reference",
-      "paragraph_id": "343252352",
+      "paragraph_id": "716868615",
       "paraPrIDRef": "16",
       "styleIDRef": "14"
     },
     {
       "role": "reference",
-      "paragraph_id": "223110682",
+      "paragraph_id": "631494728",
       "paraPrIDRef": "16",
       "styleIDRef": "14"
     },
     {
       "role": "reference",
-      "paragraph_id": "287444316",
+      "paragraph_id": "401338427",
       "paraPrIDRef": "16",
       "styleIDRef": "14"
     },
     {
       "role": "reference",
-      "paragraph_id": "2109466647",
+      "paragraph_id": "1262063896",
       "paraPrIDRef": "16",
       "styleIDRef": "14"
     },
     {
       "role": "reference",
-      "paragraph_id": "903336504",
+      "paragraph_id": "1584552433",
       "paraPrIDRef": "16",
       "styleIDRef": "14"
     },
     {
       "role": "reference",
-      "paragraph_id": "394861844",
+      "paragraph_id": "9371732",
       "paraPrIDRef": "16",
       "styleIDRef": "14"
     },
     {
       "role": "reference",
-      "paragraph_id": "356883891",
+      "paragraph_id": "1800629062",
       "paraPrIDRef": "16",
       "styleIDRef": "14"
     },
     {
       "role": "reference",
-      "paragraph_id": "1352452899",
+      "paragraph_id": "1177986",
       "paraPrIDRef": "16",
       "styleIDRef": "14"
     },
     {
       "role": "reference",
-      "paragraph_id": "622810788",
+      "paragraph_id": "370964783",
       "paraPrIDRef": "16",
       "styleIDRef": "14"
     },
     {
       "role": "reference",
-      "paragraph_id": "665883100",
+      "paragraph_id": "928981910",
       "paraPrIDRef": "16",
       "styleIDRef": "14"
     },
     {
       "role": "reference",
-      "paragraph_id": "2040814104",
+      "paragraph_id": "865564932",
       "paraPrIDRef": "16",
       "styleIDRef": "14"
     },
     {
       "role": "reference",
-      "paragraph_id": "1501628826",
+      "paragraph_id": "68784661",
       "paraPrIDRef": "16",
       "styleIDRef": "14"
     },
     {
       "role": "reference",
-      "paragraph_id": "2113119446",
+      "paragraph_id": "526951287",
       "paraPrIDRef": "16",
       "styleIDRef": "14"
     },
     {
       "role": "section",
-      "paragraph_id": "1276082514",
+      "paragraph_id": "1030791756",
       "paraPrIDRef": "28",
       "styleIDRef": "5"
     },
     {
       "role": "body",
-      "paragraph_id": "1396436171",
+      "paragraph_id": "340701520",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "reference",
-      "paragraph_id": "1735226015",
+      "paragraph_id": "205587987",
       "paraPrIDRef": "16",
       "styleIDRef": "14"
     },
     {
       "role": "reference",
-      "paragraph_id": "204068041",
+      "paragraph_id": "2058274155",
       "paraPrIDRef": "16",
       "styleIDRef": "14"
     },
     {
       "role": "reference",
-      "paragraph_id": "487486441",
+      "paragraph_id": "1385911737",
       "paraPrIDRef": "16",
       "styleIDRef": "14"
     },
     {
       "role": "reference",
-      "paragraph_id": "2057275672",
+      "paragraph_id": "1308069882",
       "paraPrIDRef": "16",
       "styleIDRef": "14"
     },
     {
       "role": "reference",
-      "paragraph_id": "98635849",
+      "paragraph_id": "1973303615",
       "paraPrIDRef": "16",
       "styleIDRef": "14"
     },
     {
       "role": "reference",
-      "paragraph_id": "561975200",
+      "paragraph_id": "833552544",
       "paraPrIDRef": "16",
       "styleIDRef": "14"
     },
     {
       "role": "body",
-      "paragraph_id": "1433204096",
+      "paragraph_id": "269181749",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "section",
-      "paragraph_id": "1505998616",
+      "paragraph_id": "1182810138",
       "paraPrIDRef": "28",
       "styleIDRef": "5"
     },
     {
       "role": "usage",
-      "paragraph_id": "1266021456",
+      "paragraph_id": "1754090477",
       "paraPrIDRef": "13",
       "styleIDRef": "3"
     },
     {
       "role": "usage",
-      "paragraph_id": "1275198468",
+      "paragraph_id": "280058971",
       "paraPrIDRef": "13",
       "styleIDRef": "3"
     },
     {
       "role": "usage_url",
-      "paragraph_id": "1593735962",
+      "paragraph_id": "1495969491",
       "paraPrIDRef": "13",
       "styleIDRef": "3"
     },
     {
       "role": "usage",
-      "paragraph_id": "1661064955",
+      "paragraph_id": "1428880020",
       "paraPrIDRef": "13",
       "styleIDRef": "3"
     },
     {
       "role": "usage_url",
-      "paragraph_id": "570324731",
+      "paragraph_id": "971489056",
       "paraPrIDRef": "13",
       "styleIDRef": "3"
     },
     {
       "role": "usage",
-      "paragraph_id": "1000594699",
+      "paragraph_id": "899038886",
       "paraPrIDRef": "13",
       "styleIDRef": "3"
     },
     {
       "role": "usage_url",
-      "paragraph_id": "1262865099",
+      "paragraph_id": "2041837257",
       "paraPrIDRef": "13",
       "styleIDRef": "3"
     },
     {
       "role": "usage",
-      "paragraph_id": "528137943",
+      "paragraph_id": "1317919665",
       "paraPrIDRef": "13",
       "styleIDRef": "3"
     },
     {
       "role": "usage_url",
-      "paragraph_id": "1030464782",
+      "paragraph_id": "253035365",
       "paraPrIDRef": "13",
       "styleIDRef": "3"
     },
     {
       "role": "chapter",
-      "paragraph_id": "1727335004",
+      "paragraph_id": "1106087808",
       "paraPrIDRef": "5",
       "styleIDRef": "12"
     },
     {
       "role": "body",
-      "paragraph_id": "453659419",
+      "paragraph_id": "1947128769",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "table_caption",
-      "paragraph_id": "1362092507",
+      "paragraph_id": "1747161996",
       "paraPrIDRef": "31",
       "styleIDRef": "15"
     },
     {
       "role": "table",
-      "paragraph_id": "1797530804",
+      "paragraph_id": "1269315204",
       "paraPrIDRef": "20",
       "styleIDRef": "17"
     },
     {
       "role": "table_caption",
-      "paragraph_id": "1258296537",
+      "paragraph_id": "1782124695",
       "paraPrIDRef": "31",
       "styleIDRef": "15"
     },
     {
       "role": "table",
-      "paragraph_id": "42155500",
+      "paragraph_id": "910813007",
       "paraPrIDRef": "20",
       "styleIDRef": "17"
     },
     {
       "role": "table_caption",
-      "paragraph_id": "207416909",
+      "paragraph_id": "308619269",
       "paraPrIDRef": "31",
       "styleIDRef": "15"
     },
     {
       "role": "table",
-      "paragraph_id": "2061759894",
+      "paragraph_id": "469663900",
       "paraPrIDRef": "20",
       "styleIDRef": "17"
     },
     {
       "role": "table_caption",
-      "paragraph_id": "1188740690",
+      "paragraph_id": "1559516620",
       "paraPrIDRef": "31",
       "styleIDRef": "15"
     },
     {
       "role": "table",
-      "paragraph_id": "1754508694",
+      "paragraph_id": "1715978410",
       "paraPrIDRef": "20",
       "styleIDRef": "17"
     },
     {
       "role": "table_caption",
-      "paragraph_id": "1511195306",
+      "paragraph_id": "1604716390",
       "paraPrIDRef": "31",
       "styleIDRef": "15"
     },
     {
       "role": "table",
-      "paragraph_id": "1593329218",
+      "paragraph_id": "1016830043",
       "paraPrIDRef": "20",
       "styleIDRef": "17"
     },
     {
       "role": "table_caption",
-      "paragraph_id": "755578831",
+      "paragraph_id": "786101470",
       "paraPrIDRef": "31",
       "styleIDRef": "15"
     },
     {
       "role": "table",
-      "paragraph_id": "1345126361",
+      "paragraph_id": "1137332738",
       "paraPrIDRef": "20",
       "styleIDRef": "17"
     },
     {
       "role": "table_caption",
-      "paragraph_id": "1079970581",
+      "paragraph_id": "629326155",
       "paraPrIDRef": "31",
       "styleIDRef": "15"
     },
     {
       "role": "table",
-      "paragraph_id": "451273464",
+      "paragraph_id": "673292747",
       "paraPrIDRef": "20",
       "styleIDRef": "17"
     },
     {
       "role": "table_caption",
-      "paragraph_id": "1497535133",
+      "paragraph_id": "221932268",
       "paraPrIDRef": "31",
       "styleIDRef": "15"
     },
     {
       "role": "table",
-      "paragraph_id": "498379761",
+      "paragraph_id": "646947384",
       "paraPrIDRef": "20",
       "styleIDRef": "17"
     },
     {
       "role": "table_caption",
-      "paragraph_id": "486334357",
+      "paragraph_id": "1513998545",
       "paraPrIDRef": "31",
       "styleIDRef": "15"
     },
     {
       "role": "table",
-      "paragraph_id": "242045938",
+      "paragraph_id": "1225459049",
       "paraPrIDRef": "20",
       "styleIDRef": "17"
     },
     {
       "role": "chapter",
-      "paragraph_id": "2145676718",
+      "paragraph_id": "328828061",
       "paraPrIDRef": "5",
       "styleIDRef": "12"
     },
     {
       "role": "body",
-      "paragraph_id": "915983006",
+      "paragraph_id": "1122954417",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "section",
-      "paragraph_id": "495881248",
+      "paragraph_id": "1625943547",
       "paraPrIDRef": "28",
       "styleIDRef": "5"
     },
     {
       "role": "body",
-      "paragraph_id": "1940510948",
+      "paragraph_id": "65288135",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "1272087125",
+      "paragraph_id": "748057201",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "1824273680",
+      "paragraph_id": "794203223",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "1818241711",
+      "paragraph_id": "1309604825",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "section",
-      "paragraph_id": "2058300408",
+      "paragraph_id": "2106314142",
       "paraPrIDRef": "28",
       "styleIDRef": "5"
     },
     {
       "role": "body",
-      "paragraph_id": "956323913",
+      "paragraph_id": "1144163353",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "1851443631",
+      "paragraph_id": "1668031811",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "1948063600",
+      "paragraph_id": "1731459618",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "949296976",
+      "paragraph_id": "2137994718",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "section",
-      "paragraph_id": "1365714146",
+      "paragraph_id": "1353677922",
       "paraPrIDRef": "28",
       "styleIDRef": "5"
     },
     {
       "role": "body",
-      "paragraph_id": "730312118",
+      "paragraph_id": "633385881",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "1672832478",
+      "paragraph_id": "710039043",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "1882521037",
+      "paragraph_id": "328377703",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "1635339236",
+      "paragraph_id": "211680998",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "section",
-      "paragraph_id": "1906504148",
+      "paragraph_id": "2033373130",
       "paraPrIDRef": "28",
       "styleIDRef": "5"
     },
     {
       "role": "body",
-      "paragraph_id": "919311140",
+      "paragraph_id": "1870558729",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "1292997833",
+      "paragraph_id": "1590737816",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "528838491",
+      "paragraph_id": "2010532314",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "904870549",
+      "paragraph_id": "2022975841",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "section",
-      "paragraph_id": "627798936",
+      "paragraph_id": "1574906198",
       "paraPrIDRef": "28",
       "styleIDRef": "5"
     },
     {
       "role": "body",
-      "paragraph_id": "607221349",
+      "paragraph_id": "1017023867",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "2096536826",
+      "paragraph_id": "326452075",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "1563434375",
+      "paragraph_id": "1253057458",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "1926327774",
+      "paragraph_id": "360862671",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "section",
-      "paragraph_id": "2122963384",
+      "paragraph_id": "377564212",
       "paraPrIDRef": "28",
       "styleIDRef": "5"
     },
     {
       "role": "body",
-      "paragraph_id": "1530286825",
+      "paragraph_id": "958455558",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "1532082514",
+      "paragraph_id": "786442965",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "216598648",
+      "paragraph_id": "640829865",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "788805635",
+      "paragraph_id": "704990490",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "section",
-      "paragraph_id": "2042251870",
+      "paragraph_id": "806901329",
       "paraPrIDRef": "28",
       "styleIDRef": "5"
     },
     {
       "role": "body",
-      "paragraph_id": "148088206",
+      "paragraph_id": "974776023",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "495679926",
+      "paragraph_id": "1346499578",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "76883628",
+      "paragraph_id": "1941873774",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "1175867845",
+      "paragraph_id": "102709452",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "section",
-      "paragraph_id": "709717767",
+      "paragraph_id": "602174795",
       "paraPrIDRef": "28",
       "styleIDRef": "5"
     },
     {
       "role": "body",
-      "paragraph_id": "109068729",
+      "paragraph_id": "1042871785",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "476573560",
+      "paragraph_id": "1694592178",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "694594203",
+      "paragraph_id": "484898942",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "1711375690",
+      "paragraph_id": "1569541818",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "section",
-      "paragraph_id": "1026016921",
+      "paragraph_id": "1537320742",
       "paraPrIDRef": "28",
       "styleIDRef": "5"
     },
     {
       "role": "body",
-      "paragraph_id": "695977179",
+      "paragraph_id": "503644944",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "1564102832",
+      "paragraph_id": "173968617",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "94491581",
+      "paragraph_id": "1407468268",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     },
     {
       "role": "body",
-      "paragraph_id": "2014590336",
+      "paragraph_id": "2129525672",
       "paraPrIDRef": "27",
       "styleIDRef": "3"
     }
@@ -6314,13 +6282,13 @@
     "width": 42522
   },
   "inputs": {
-    "manuscript_sha256": "bc35b3ebb43762cf31871700979ca272b09ce20aa17bfd0bfea93eb997c26e11",
-    "tables_sha256": "1579621ef10757c809ee48389d28f77f6605a4a091ac32b2cb6d9ab8896b79cb"
+    "manuscript_sha256": "3efcfdc14ec572a59aebc93b70a0205cb0d80efdf20dd05b42d600d172e16d25",
+    "tables_sha256": "5e52e53a47ae689cccddedc6804a9efd6f52887b29cc8907ca2a15b3067cf683"
   },
   "output": {
     "filename": "GRADUATION_REPORT_60Q_FINAL.hwpx",
-    "sha256": "61c551ce88abc8a165d261e914ec27f8cdff41d8789efc6c723bb4f0358758d6",
-    "bytes": 1686294
+    "sha256": "dfdb762e6b9db0981206eb7843667ac71fcaf00445579433b05a7f647d951a3a",
+    "bytes": 1700026
   },
   "xml_validation": "ValidationReport(validated_parts=('Contents/header.xml', 'Contents/section0.xml'), issues=())"
 }

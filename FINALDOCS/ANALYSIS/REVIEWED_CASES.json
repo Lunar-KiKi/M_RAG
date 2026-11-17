@@ -1008,7 +1008,7 @@
     "document": "RAG Survey",
     "source_page": 3,
     "answer_span": "The Naive RAG follows a traditional process that includes indexing, retrieval, and generation, which is also characterized as a 'Retrieve-Read' framework.",
-    "required_information": "인덱싱, 검색, 생성의 처리 순서",
+    "required_information": "색인, 검색, 생성의 처리 순서",
     "comparison": "미적용 → HyDE+CAD",
     "same_input_passages": false,
     "same_ordered_chunk_ids": false,

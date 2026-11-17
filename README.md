@@ -5,6 +5,8 @@
 
 동국대학교 WISE캠퍼스 컴퓨터공학과 졸업자격실험보고서 (2026년 11월 제출)
 
+> 프로젝트 상태: 2026년 11월 제출을 마친 완료 프로젝트입니다. 저장소의 논문 PDF와 HWPX는 개인 정보 칸을 비운 공개본이며 최신 원고로 생성했습니다.
+
 | 졸업자격실험보고서 | A1 포스터 | 제출 패키지 | 포트폴리오 |
 |---|---|---|---|
 | [PDF](FINALDOCS/DELIVERY/GRADUATION_REPORT_60Q_FINAL.pdf) · [원고](FINALDOCS/MANUSCRIPT/GRADUATION_REPORT_TRANSFER_KO_60Q.md) | [인쇄 PDF](FINALDOCS/POSTER/FINAL/M_RAG_A1_FINAL_PRINT.pdf) | [FINALDOCS](FINALDOCS/README.md) | [lxnx-hn.github.io](https://lxnx-hn.github.io/#project-cube-rag) |
