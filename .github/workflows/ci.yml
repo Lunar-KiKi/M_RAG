@@ -35,14 +35,9 @@ jobs:
       - name: Format check (black)
         run: black --check .
 
-      - name: Run pytest (allow no tests)
-        run: |
-          set +e
-          pytest -q
-          code=$?
-          if [ "$code" -ne 0 ] && [ "$code" -ne 5 ]; then
-            exit "$code"
-          fi
+      - name: Run pytest
+        working-directory: .
+        run: python -m pytest -q tests/backend experiments/tests
 
       - name: Build backend image
         run: docker build -t mrag-backend-ci .
