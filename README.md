@@ -13,7 +13,7 @@
 
 | 졸업자격실험보고서 | A1 포스터 | 제출 패키지 | 포트폴리오 |
 |---|---|---|---|
-| [PDF](FINALDOCS/DELIVERY/GRADUATION_REPORT_60Q_FINAL.pdf) · [원고](FINALDOCS/MANUSCRIPT/GRADUATION_REPORT_TRANSFER_KO_60Q.md) | [인쇄 PDF](FINALDOCS/POSTER/FINAL/M_RAG_A1_FINAL_PRINT.pdf) | [FINALDOCS](FINALDOCS/README.md) | [lxnx-hn.github.io](https://lxnx-hn.github.io/#project-cube-rag) |
+| [PDF](FINALDOCS/DELIVERY/GRADUATION_REPORT_60Q_FINAL.pdf) · [원고](FINALDOCS/MANUSCRIPT/GRADUATION_REPORT_TRANSFER_KO_60Q.md) | [인쇄 PDF](FINALDOCS/POSTER/FINAL/M_RAG_A1_FINAL_PRINT.pdf) | [FINALDOCS](FINALDOCS/README.md) | [lunar-kiki.github.io](https://lunar-kiki.github.io/#project-cube-rag) |
 
 ## 한눈에 보기
 
@@ -183,7 +183,7 @@ policy in the service is not claimed as validated by the thesis.
 Backend:
 
 ```powershell
-git clone https://github.com/LxNx-Hn/M_RAG.git
+git clone https://github.com/Lunar-KiKi/M_RAG.git
 cd M_RAG
 python -m venv .venv
 .venv\Scripts\Activate.ps1
